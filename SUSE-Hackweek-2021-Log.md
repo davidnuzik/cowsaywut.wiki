@@ -18,7 +18,7 @@ This is much better but I'd like to be able to check each (and not halt) and the
 ### 3/23/21
 - Continue with 3/22 iteration.
 
-So, I wanted to take what I had done yesterday and actually store each prereq check in a value. This way I may accomplish my check for each package with the which_check function, and when complete report to the user which package(s) are not on PATH. I at first thought this would require me to first initialize each variable (ex: $cowsay_check $fortune_check $lolcat_check) but it turns out you do not need to do this. If a var is not initialized (does not exist) and you try to read from it bash will just give null output rather than fail.
+So, I wanted to take what I had done yesterday and actually store each prereq check in a value. This way I may accomplish my check for each package with the which_check function, and when complete report to the user which package(s) are not on PATH. I at first thought this would require me to first initialize each variable (ex: $cowsay_check $fortune_check $lolcat_check) but it turns out you do not need to do this. If a var is not initialized (does not exist) and you try to read from it bash will just give null output rather than fail. This is different from most other interrupters which would fail on an attempt to read the value of a non-exisitent variable. For example, python will not allow this and output a NameError indicating the variable is not defined.
 
 So, I can just create the necessary vars with not-null values if the which_check passes the test (meaning that the prereq is NOT on the path (which is not good)).  The tl;dr here is that this makes things a little more efficient and cleaner so I can avoid lines to initialize these vars. Hope this makes sense :)
 
