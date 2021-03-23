@@ -22,6 +22,6 @@ So, I wanted to take what I had done yesterday and actually store each prereq ch
 
 So, I can just create the necessary vars with not-null values if the which_check passes the test (meaning that the prereq is NOT on the path (which is not good)).  The tl;dr here is that this makes things a little more efficient and cleaner so I can avoid lines to initialize these vars. Hope this makes sense :)
 
-So I will modify my which_check function and do a test for each var being not-null. If the vars are not-null then report to the user that the package is not on PATH and may need to be installed thereby completing my mission for this pre-req package check.
+So I will modify my which_check function and if it passes (prereq is not on path) create the var and assign a value (so it's not-null). If the vars are not-null then OUTSIDE the function and AFTER the for loop, report to the user that the package is not on PATH and may need to be installed thereby completing my mission for this pre-req package check.
 
 - Finally, time permitting today: I want to add a check for the term to be in at least 256 color mode (needed for lolcat), if not then warn the user perhaps prompt with a y/n to proceed if is not in at least 256 color mode. I tend to get lost in learning more about bash (lots of reading docs) and finagling with the script so this might have to wait until tomorrow though.
