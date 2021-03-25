@@ -27,4 +27,12 @@ So I will modify my which_check function and if it passes (prereq is not on path
 Progress today: https://github.com/davidnuzik/cowsaywut/commit/b2e32d03550c0743eccbf4c6cd646e6b98412ff9
 I was thinking along the correct lines, but for hours had a hard time determining how to best implement these checks. Brian Downs helped me out and we met for a while and he taught me a few things. I was able to break down what we were doing and run thru it with him and ensure I understood what we did. The changes here could still be improved and cleaned up some so that can keep me busy if I wish to pursue this.
 
-- Finally, time permitting today: I want to add a check for the term to be in at least 256 color mode (needed for lolcat), if not then warn the user perhaps prompt with a y/n to proceed if is not in at least 256 color mode. I tend to get lost in learning more about bash (lots of reading docs) and finagling with the script so this might have to wait until tomorrow though (I ended up not having enough time today to do this yet).
+### 3/24/21
+- Add a check to the script to ensure that TERM supports sufficient amount of colors for lolcat.
+I added some logic to ensure that output we get from `tput colors` is 1. not an error (doesn't exit with non-zero) and 2. is a value of -1 or greater than 7. This should be safe to assume if this is true lolcat will display correctly. Most of today I went down a rabbit hold learning about terminals and terminfo and the history behind it. Additionally, a lot of reading up on bash documentation.
+
+Progress today: https://github.com/davidnuzik/cowsaywut/commit/06d93d1e80bd7f2cfdd346973d1ac8180babe53e
+It took me a while to get all this done correctly but I got it all sorted. I also spent a lot of time today in bash documentation.
+
+### 3/25/21
+- Time permitting, I want to try to rewrite this, whether it's just the basics or the whole thing, in python or go in a new branch.
