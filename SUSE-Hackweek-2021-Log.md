@@ -40,3 +40,6 @@ It took me a while to get all this done correctly but I got it all sorted. I als
 I got distracted and started playing with K3s and RKE2. I was able to read up some on first steps with go and created https://github.com/davidnuzik/cowsaywut/commit/1c37eb8a1962f1f3b8e57d77887d4417b9f353ba but much work needs to be done.
 
 I think I'll put this on pause and spend the half day I'm available tomorrow focusing on k3s/rke2 or possibly Rancher. I'm moving to a QA role and this would be time well spent.
+
+### 3/26/21
+- I spent the majority of my day playing with K3s and RKE2. It was time well spent as I haven't touched it in a while.
